@@ -20,10 +20,10 @@ Payload:
 >password: PASSWORD
 
 ### Response
-**OK(200)**: **`Session Token`**  
+* **OK(200)**: **`Session Token`**  
 Successful login, the **`Session Token`** is attached as payload.
 
-**Unauthorized(400)**: login failed due to incorrect username/password  
+* **Unauthorized(400)**: login failed due to incorrect username/password  
 Unsuccessful login due to invalid credentials.
 
 ***
@@ -43,9 +43,9 @@ Method: **POST**
 Payload: the to be verified token  
 
 ### Response
-**OK(200)**: valid token
+* **OK(200)**: valid token
 
-**Unauthorized(400)**: no such token
+* **Unauthorized(400)**: no such token
 
 ***
 
