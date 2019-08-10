@@ -1,10 +1,10 @@
 # API Documentation
 
 ## Content
-1. Auth
-2. ControllerAPI
-3. Register
-4. UserAPI
+[1. Auth](https://github.com/raflchan/Application/wiki#auth)  
+[2. ControllerAPI](https://github.com/raflchan/Application/wiki#controllerapi)  
+[3. Register](https://github.com/raflchan/Application/wiki#register)  
+[4. UserAPI](https://github.com/raflchan/Application/wiki#userapi)  
 
 ***
 
