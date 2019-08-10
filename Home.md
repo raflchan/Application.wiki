@@ -1,4 +1,5 @@
 
+
 # API Documentation
 
 ## Content
@@ -79,7 +80,11 @@ The requested username is already taken, no new account has been created.
 
 ## getVerifyToken
 ### Request
-Method: **POST**
+Method: **GET**
+
+Header:
+>Cookie: **`Session Token`**  
+>Type: getVerifyToken
 ### Response
 **OK (200)**: `Verification Token`  
 Successful request, the **`Verification Token`** is attached as payload.
