@@ -1,3 +1,4 @@
+
 # API Documentation
 
 ## Content
@@ -10,20 +11,22 @@
 
 # Auth
 
+**All requests to the Auth API go to `/auth`.**
+
 ## login
-**All requests to the Auth API go to `/auth`**
 ### Request
 Method: **POST**
+
 
 Payload:  
 >username: USERNAME  
 >password: PASSWORD
 
 ### Response
-* **OK(200)**: **`Session Token`**  
+* **OK (200)**: **`Session Token`**  
 Successful login, the **`Session Token`** is attached as payload.
 
-* **Unauthorized(400)**: login failed due to incorrect username/password  
+* **Unauthorized (400)**: login failed due to incorrect username/password  
 Unsuccessful login due to invalid credentials.
 
 ***
@@ -33,26 +36,50 @@ Unsuccessful login due to invalid credentials.
 **All requests to the ControllerAPI go to `/controllerapi` must contain the header `Token` with a Token (ID of the device).**
 
 ## verifyUserToken
-
 ### Request
+
 Method: **POST**
 
-**Headers:**  
+Headers:  
 >Type: verifyUserToken
 
-Payload: the to be verified token  
+Payload: `the to be verified token`  
 
 ### Response
-* **OK(200)**: valid token
+* **OK (200)**: valid token
 
-* **Unauthorized(400)**: no such token
+* **Unauthorized (400)**: no such token
 
 ***
 
 # Register
+
+**All requests to the Register API go to `/register`.**
+
+## register
+### Request
+Method: **POST**
+
+Payload:  
+>username: USERNAME  
+>password: PASSWORD
+
+### Response
+**OK (200)**: successfully created account  
+The account has been created.
+
+**Unprocessable Entity (422)**:  username taken  
+The requested username is already taken, no new account has been created.
 
 ***
 
 # UserAPI
 
 **All requests to the UserAPI have to contain the header `Cookie` with a valid `Session Token`.**
+
+## getVerifyToken
+### Request
+Method: **POST**
+### Response
+**OK (200)**: `Verification Token`  
+Successful request, the **`Verification Token`** is attached as payload.
