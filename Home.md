@@ -98,4 +98,4 @@ Header:
 >Type: getOwnedDevices
 ### Response
 **OK (200)**: `Devices`  
-Successful request, the devices are attached as payload, encoded as JSON.
+Successful request, the devices are attached as payload and encoded as JSON.
