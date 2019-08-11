@@ -76,14 +76,12 @@ The requested username is already taken, no new account has been created.
 
 # UserAPI
 
-**All requests to the UserAPI have to contain the header `Cookie` with a valid `Session Token`.**
-
 ## getVerifyToken
 ### Request
 Method: **GET**
 
 Header:
->Cookie: **`Session Token`**  
+>Session-Token: **`Session Token`**  
 >Type: getVerifyToken
 ### Response
 **OK (200)**: `Verification Token`  
@@ -94,7 +92,7 @@ Successful request, the **`Verification Token`** is attached as payload.
 Method: **GET**
 
 Header:
->Cookie: **`Session Token`**  
+>Session-Token: **`Session Token`**  
 >Type: getOwnedDevices
 ### Response
 **OK (200)**: `Devices`  
