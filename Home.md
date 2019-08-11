@@ -1,5 +1,6 @@
 
 
+
 # API Documentation
 
 ## Content
@@ -32,27 +33,6 @@ Unsuccessful login due to invalid credentials.
 
 ***
 
-# ControllerAPI
-
-**All requests to the ControllerAPI go to `/controllerapi` must contain the header `Token` with a Token (ID of the device).**
-
-## verifyUserToken
-### Request
-
-Method: **POST**
-
-Headers:  
->Type: verifyUserToken
-
-Payload: `the to be verified token`  
-
-### Response
-* **OK (200)**: valid token
-
-* **Unauthorized (400)**: no such token
-
-***
-
 # Register
 
 **All requests to the Register API go to `/register`.**
@@ -76,6 +56,17 @@ The requested username is already taken, no new account has been created.
 
 # UserAPI
 
+## getOwnedDevices
+### Request
+Method: **GET**
+
+Header:
+>Session-Token: **`Session Token`**  
+>Type: getOwnedDevices
+### Response
+**OK (200)**: **`Devices`**  
+Successful request, the devices are attached as payload and encoded as JSON.
+
 ## getVerifyToken
 ### Request
 Method: **GET**
@@ -87,13 +78,16 @@ Header:
 **OK (200)**: `Verification Token`  
 Successful request, the **`Verification Token`** is attached as payload.
 
-## getOwnedDevices
+## verifyVerificationToken
 ### Request
-Method: **GET**
+Method:**GET**
 
 Header:
->Session-Token: **`Session Token`**  
->Type: getOwnedDevices
-### Response
-**OK (200)**: `Devices`  
-Successful request, the devices are attached as payload and encoded as JSON.
+>Verification-Token: **`Verification Token`**  
+>Type: verifyVerificationToken
+## Response
+**OK (200)**: valid verification token  
+The **`VerificationToken`** is valid.
+
+**Unauthorized (403)**: invalid verification token  
+The **`VerificationToken`** is invalid.
