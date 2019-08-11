@@ -88,3 +88,14 @@ Header:
 ### Response
 **OK (200)**: `Verification Token`  
 Successful request, the **`Verification Token`** is attached as payload.
+
+## getOwnedDevices
+### Request
+Method: **GET**
+
+Header:
+>Cookie: **`Session Token`**  
+>Type: getOwnedDevices
+### Response
+**OK (200)**: `Devices`  
+Successful request, the devices are attached as payload, encoded as JSON.
