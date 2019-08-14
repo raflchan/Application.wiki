@@ -1,4 +1,4 @@
-[1. API](https://github.com/raflchan/Application/wiki#userapi)  
+[1. API](https://github.com/raflchan/Application/wiki#api)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1 getOwnedDevices](https://github.com/raflchan/Application/wiki#getowneddevices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2 getVerifyToken](https://github.com/raflchan/Application/wiki#getverifytoken)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 login](https://github.com/raflchan/Application/wiki#login)  
