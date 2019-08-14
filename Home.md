@@ -5,17 +5,8 @@
 # API Documentation
 
 ## Content
-[1. Auth](https://github.com/raflchan/Application/wiki#auth)  
-[2. Register](https://github.com/raflchan/Application/wiki#register)  
-[3. UserAPI](https://github.com/raflchan/Application/wiki#userapi)  
-
-***
-
-# Auth
-
-**All requests to the Auth API go to `/auth`.**
-
-
+[1. UserAPI](https://github.com/raflchan/Application/wiki#userapi)  
+[2. Register](https://github.com/raflchan/Application/wiki#register)
 
 ***
 
