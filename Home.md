@@ -1,11 +1,14 @@
 
-
-
-
 # API Documentation
 
 ## Content
+
+ 
 [1. UserAPI](https://github.com/raflchan/Application/wiki#userapi)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 getOwnedDevices](https://github.com/raflchan/Application/wiki#getowneddevices)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2 getVerifyToken](https://github.com/raflchan/Application/wiki#getverifytoken)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3 login](https://github.com/raflchan/Application/wiki#login)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4 verifyVerificationToken](https://github.com/raflchan/Application/wiki#verifyverificationtoken)  
 [2. Register](https://github.com/raflchan/Application/wiki#register)
 
 ***
@@ -87,6 +90,3 @@ The **`VerificationToken`** is valid.
 
 * **Unauthorized (403)**: invalid verification token  
 The **`VerificationToken`** is invalid.
-
-
-
