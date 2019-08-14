@@ -59,7 +59,7 @@ Unsuccessful login due to invalid credentials.
 
 ## register
 ### Request
-Method: ***POST**
+Method: **POST**
 
 Header:  
 >Type: register
