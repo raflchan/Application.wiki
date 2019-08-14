@@ -8,33 +8,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1 getOwnedDevices](https://github.com/raflchan/Application/wiki#getowneddevices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2 getVerifyToken](https://github.com/raflchan/Application/wiki#getverifytoken)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3 login](https://github.com/raflchan/Application/wiki#login)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.4 verifyVerificationToken](https://github.com/raflchan/Application/wiki#verifyverificationtoken)  
-[2. Register](https://github.com/raflchan/Application/wiki#register)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4 Register](https://github.com/raflchan/Application/wiki#register)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5 verifyVerificationToken](https://github.com/raflchan/Application/wiki#verifyverificationtoken)  
 
 ***
 
-# Register
-
-**All requests to the Register API go to `/register`.**
-
-## register
-### Request
-Method: **POST**
-
-Payload:  
->username: USERNAME  
->password: PASSWORD
-
-### Response
-* **OK (200)**: successfully created account  
-The account has been created.
-
-* **Unprocessable Entity (422)**:  username taken  
-The requested username is already taken, no new account has been created.
-
-***
 
 # API
+**All requests to the API go to `https://app.rafl.cf/api`**
 
 ## getOwnedDevices
 ### Request
@@ -76,6 +57,24 @@ Successful login, the **`Session Token`** is attached as payload.
 * **Unauthorized (401)**: invalid username/password  
 Unsuccessful login due to invalid credentials.
 
+## register
+### Request
+Method: ***POST**
+
+Header:  
+>Type: register
+
+Payload:  
+>username=**`USERNAME`**  
+>password=**`PASSWORD`**
+
+### Response
+* **OK (200)**: successfully created account  
+The account has been created.
+
+* **Unprocessable Entity (422)**:  username taken  
+The requested username is already taken, no new account has been created.
+
 ## verifyVerificationToken
 ### Request
 Method:**GET**
@@ -90,3 +89,6 @@ The **`VerificationToken`** is valid.
 
 * **Unauthorized (403)**: invalid verification token  
 The **`VerificationToken`** is invalid.
+
+
+
